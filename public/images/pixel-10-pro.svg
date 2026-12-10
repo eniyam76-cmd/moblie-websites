@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F7FD"/>
+      <stop offset="100%" stop-color="#ECECF7"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E5EC"/>
+      <stop offset="50%" stop-color="#B8BECB"/>
+      <stop offset="100%" stop-color="#8C93A4"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D2D6E0"/>
+      <stop offset="20%" stop-color="#F3F5FA"/>
+      <stop offset="80%" stop-color="#E4E7F0"/>
+      <stop offset="100%" stop-color="#B0B6C4"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#3A4A6B"/>
+      <stop offset="45%" stop-color="#141925"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="18" dy="30" stdDeviation="24" flood-color="#191B23" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <g transform="translate(400 400) rotate(-14) translate(-165 -310)" filter="url(#shadow)">
+    <rect x="0" y="0" width="330" height="620" rx="46" fill="url(#frame)"/>
+    <rect x="6" y="6" width="318" height="608" rx="41" fill="url(#body)"/>
+    <rect x="26" y="72" width="278" height="92" rx="46" fill="url(#visor)" stroke="#A7AEBC" stroke-width="2"/>
+    <rect x="38" y="82" width="212" height="72" rx="36" fill="#171920"/>
+    <circle cx="82" cy="118" r="24" fill="url(#lens)" stroke="#2F3545" stroke-width="3"/>
+    <circle cx="76" cy="112" r="7" fill="#7DA4FF" opacity="0.45"/>
+    <circle cx="146" cy="118" r="22" fill="url(#lens)" stroke="#2F3545" stroke-width="3"/>
+    <circle cx="141" cy="112" r="6" fill="#7DA4FF" opacity="0.4"/>
+    <rect x="192" y="99" width="38" height="38" rx="10" fill="url(#lens)" stroke="#2F3545" stroke-width="2.5"/>
+    <circle cx="272" cy="106" r="10" fill="#FFF2D6" stroke="#C5C9D4" stroke-width="2"/>
+    <circle cx="272" cy="132" r="6" fill="#2A2F3D"/>
+    <circle cx="165" cy="340" r="18" fill="none" stroke="#D7D9E2" stroke-width="3"/>
+  </g>
+</svg>
